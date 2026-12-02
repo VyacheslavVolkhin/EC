@@ -1486,6 +1486,9 @@ html.with-fancybox body.hide-scrollbar {
 .section-box > *:last-child {
   margin-bottom: 0;
 }
+[id] {
+  scroll-margin-top: var(--sectionMargin);
+}
 @media (max-width: 1023px) {
   .tiles-box:has(.item-tile-info-ico) .sl-wrapo,
   .tiles-box:has(.item-tile-info-ico) .item-wrap {
