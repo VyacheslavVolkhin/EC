@@ -464,9 +464,20 @@ html.with-fancybox body.hide-scrollbar {
   -webkit-transition: all ease 0.2s;
   transition: all ease 0.2s;
 }
+.header-fixed .header {
+  -webkit-box-shadow: 0 3px 10px 0 rgba(32, 49, 67, 0.12);
+  box-shadow: 0 3px 10px 0 rgba(32, 49, 67, 0.12);
+}
 .header {
   z-index: 100;
   margin-bottom: 5rem;
+  position: sticky;
+  background: var(--clr-bg-white);
+  top: 0;
+  left: 0;
+  right: 0;
+  -webkit-transition: all ease 0.2s;
+  transition: all ease 0.2s;
 }
 .header .inner-wrap {
   min-height: 90px;
@@ -529,7 +540,7 @@ html.with-fancybox body.hide-scrollbar {
 }
 .header .btn-menu:hover,
 .header .btn-menu.active {
-  color: var(--clr-att);
+  color: #28a650;
 }
 .header .menu {
   display: -webkit-box;
@@ -583,8 +594,11 @@ html.with-fancybox body.hide-scrollbar {
 .footer .info-wrap:last-child {
   text-align: right;
 }
-.footer a:not(:hover) {
+.footer a {
   color: inherit;
+}
+.footer a:hover {
+  color: #28a650;
 }
 .logo {
   display: -webkit-box;
@@ -1406,6 +1420,13 @@ html.with-fancybox body.hide-scrollbar {
   overflow: hidden;
   max-width: 50%;
 }
+.info-contacts-box .map-object {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
 .info-contacts-box .action-wrap {
   margin-top: 7rem;
 }
@@ -1487,7 +1508,7 @@ html.with-fancybox body.hide-scrollbar {
   margin-bottom: 0;
 }
 [id] {
-  scroll-margin-top: var(--sectionMargin);
+  scroll-margin-top: calc(50px + var(--sectionMargin));
 }
 @media (max-width: 1023px) {
   .tiles-box:has(.item-tile-info-ico) .sl-wrapo,

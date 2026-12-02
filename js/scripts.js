@@ -1,5 +1,21 @@
 document.addEventListener("DOMContentLoaded", function() {
 
+
+	//fixed header
+	 window.addEventListener("scroll", function () {
+	   const windowTop = window.pageYOffset;
+	   if (windowTop > 10) {
+		 document.querySelector(".wrap").classList.add("header-fixed");
+		} else {
+		 document.querySelector(".wrap").classList.remove("header-fixed");
+		}
+	});
+	document.querySelectorAll('.header .btn-menu[href^="#"]').forEach(link => {
+		link.addEventListener('click', () => {
+		  document.querySelector('.js-btn-popup-toggle')?.classList.remove('active');
+		});
+	  });
+
 	//fancybox
 	Fancybox.bind("[data-fancybox]", {
 		//settings
